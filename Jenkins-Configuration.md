@@ -1,0 +1,1 @@
+This page will describe the configurations needed on Jenkins in order to work with this library
