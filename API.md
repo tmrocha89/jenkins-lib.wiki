@@ -1,6 +1,3 @@
-# API
-
-
 ## Compilers
 Tools that you use to compile your software
 ### MsBuildBuilder
