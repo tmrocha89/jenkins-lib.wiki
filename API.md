@@ -28,7 +28,7 @@ Nuget handler for .Net projects.
 
 ## Platform Runners
 This is where your commands will be executed.
-I must choose the right runner for your platform.
+You must choose the right runner for your platform.
 ### WindowsPlatformRunner
 Used for Windows OS.
 By default it is using the bat command. Powershell will be supported in the future.
